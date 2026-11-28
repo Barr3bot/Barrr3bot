@@ -5,3 +5,11 @@ https://7movies.ws/
 https://atlantic.bz/
 
 https://flystream.net/
+
+ANIME:
+
+https://reanime.cz/
+
+https://anipm.pk/
+
+https://animex.one/home
