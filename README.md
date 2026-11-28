@@ -29,3 +29,7 @@ https://cyrisia.com/?type=ln
 MANGA
 
 https://mangadot.net/
+
+MUSIC
+
+https://soundcloud.com/discover
