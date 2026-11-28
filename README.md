@@ -21,3 +21,11 @@ https://streamfree.top/
 https://ppv.st/
 
 https://tim-streams.com/
+
+LIGHT NOVEL 
+
+https://cyrisia.com/?type=ln
+
+MANGA
+
+https://mangadot.net/
