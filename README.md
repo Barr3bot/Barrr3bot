@@ -33,3 +33,10 @@ https://mangadot.net/
 MUSIC
 
 https://soundcloud.com/discover
+
+YT UNBLOCKED
+
+https://cdn.youtubeunblocked.live/
+
+GAMES
+
