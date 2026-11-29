@@ -43,3 +43,13 @@ GAMES
 https://poki.com/
 
 https://www.crazygames.com/
+
+https://truffled.lol/
+
+https://gn-math.dev/
+
+SOCIAL MEDIA
+
+https://www.tiktok.com/
+
+https://www.reddit.com/
