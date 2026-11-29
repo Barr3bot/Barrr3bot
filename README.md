@@ -42,6 +42,8 @@ GAMES
 
 https://poki.com/
 
+https://www.gamenora.com/
+
 https://www.crazygames.com/
 
 https://truffled.lol/
