@@ -40,3 +40,6 @@ https://cdn.youtubeunblocked.live/
 
 GAMES
 
+https://poki.com/
+
+https://www.crazygames.com/
