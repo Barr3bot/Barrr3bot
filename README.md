@@ -1,3 +1,7 @@
+PROXIES(ALL IN ONE)
+
+https://eml0073.github.io/Unblocked-Games/index.html
+
 MOVIES:
 
 https://7movies.ws/
