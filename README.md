@@ -60,4 +60,8 @@ https://www.tiktok.com/
 
 https://www.reddit.com/
 
-https://discord.gg/
+https://discord.com/app
+
+https://duckduckgo.com/
+
+https://chatgpt.com/
